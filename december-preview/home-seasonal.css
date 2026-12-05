@@ -73,8 +73,8 @@ body[data-home-seasonal] .featured-promo-panel .featured-countdown-card { margin
     grid-template-rows: minmax(132px,auto) auto auto auto auto auto;
   }
   .december-home-active body[data-home-seasonal] .featured-promo-row::before {
-    inset: 0 0 auto; height: 185px; background-size: auto 230px; background-position: 25% top;
-    -webkit-mask-image: linear-gradient(#000 65%,transparent); mask-image: linear-gradient(#000 65%,transparent);
+    inset: 0 0 auto; height: 185px; background-size: auto clamp(150px,47.5vw,205px); background-position: 62% top;
+    -webkit-mask-image: linear-gradient(#000 75%,transparent); mask-image: linear-gradient(#000 75%,transparent);
   }
   .december-home-active body[data-home-seasonal] .featured-promo-offer,
   .december-home-active body[data-home-seasonal] .home-offer-copy { display: contents; }
