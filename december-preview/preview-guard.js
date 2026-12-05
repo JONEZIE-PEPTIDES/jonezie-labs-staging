@@ -14,3 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
   setTimeout(()=>document.querySelector('.site-header-home')?.classList.remove('header-scrolled-away'),250);
  });
 });
+
+window.addEventListener('load', () => {
+ if(location.hash==='#featured') document.querySelector('.site-header-home')?.classList.remove('header-scrolled-away');
+});
