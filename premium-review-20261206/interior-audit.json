@@ -1,0 +1,74 @@
+[
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/research-guides.html",
+    "width": 390
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/comparison.html",
+    "width": 390
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/partners.html",
+    "width": 390
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/why-jonezie.html",
+    "width": 390
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/privacy.html",
+    "width": 390
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/lab-results.html",
+    "width": 390
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/research-guides.html",
+    "width": 1440
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/comparison.html",
+    "width": 1440
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/partners.html",
+    "width": 1440
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/why-jonezie.html",
+    "width": 1440
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/privacy.html",
+    "width": 1440
+  },
+  {
+    "background": "linear-gradient(90deg, rgb(9, 46, 36) 0%, rgb(7, 40, 30) 44%, rgb(6, 31, 23) 74%, rgb(4, 23, 15) 100%)",
+    "overflow": false,
+    "page": "/after/lab-results.html",
+    "width": 1440
+  }
+]
