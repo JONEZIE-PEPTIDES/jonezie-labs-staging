@@ -1,0 +1,1 @@
+window.JONEZIE_ORDER_REQUEST_CONFIG={endpoint:'',fallbackEmail:'orders@jonezielabs.com'};
